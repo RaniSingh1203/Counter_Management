@@ -1,42 +1,77 @@
-# p4
+# 🧮 Counter_Management (Vue 3 + Pinia + Persist)
 
-This template should help get you started developing with Vue 3 in Vite.
+A dynamic counter management dashboard built with **Vue 3**, **Pinia**, and **Pinia Persisted State Plugin**.
 
-## Recommended IDE Setup
+This app allows users to create multiple counters with rack numbers, increment/decrement values with limits, and automatically persist data in local storage.
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+---
 
-## Recommended Browser Setup
+## 🚀 Features
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+* ✅ Add multiple counters
+* ✅ Set rack number for each counter
+* ✅ Increment / Decrement with min-max control
+* ✅ Reset individual counter
+* ✅ Persistent state using `pinia-plugin-persistedstate`
+* ✅ Clean green glass UI design
+* ✅ Fully reactive store management
+* ✅ TypeScript support
 
-## Type Support for `.vue` Imports in TS
+---
 
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
+## 🛠️ Tech Stack
 
-## Customize configuration
+* Vue 3 (Composition API + `<script setup>`)
+* Pinia (State Management)
+* pinia-plugin-persistedstate
+* Vue Router
+* TypeScript
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+---
 
-## Project Setup
+## 🧠 How State Persistence Works
 
-```sh
-npm install
+This project uses:
+
+```
+pinia-plugin-persistedstate
 ```
 
-### Compile and Hot-Reload for Development
 
-```sh
+
+This ensures:
+
+* Counter data is saved in localStorage
+* Data remains after page refresh
+* No backend required
+
+---
+
+## 🖥️ Installation
+
+```bash
+npm install
 npm run dev
 ```
 
-### Type-Check, Compile and Minify for Production
+---
 
-```sh
+## 📦 Build for Production
+
+```bash
 npm run build
 ```
+
+---
+
+## 🎯 Future Improvements
+
+* Add counter delete feature
+* Add dashboard analytics
+* Deploy to Netlify
+
+---
+
+## 👩‍💻 Author
+
+Rani Singh
